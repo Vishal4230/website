@@ -1,0 +1,6 @@
+{
+  "name": "Velan Heritage",
+  "description": "Handcrafted South Indian heirloom dolls carved from seasoned wood, clay, and handloom Kanchipuram silk by master artisans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
